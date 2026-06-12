@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "e71933c1d8adb5849acc12c35929d05c",
     "applicationID": 38532,
-    "creativeName": "SRCRG_V02_HoaiTT_ToiNV",
+    "creativeName": "SRCRG_V03_HoaiTT_ToiNV",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -138,9 +138,11 @@
             ]
         },
         "scenes": [
-            "Assets/Scenes/SampleScene.unity"
+            "Assets/Scenes/PoliceChaseHighway.unity"
         ],
-        "disabledScenes": [],
+        "disabledScenes": [
+            "Assets/Scenes/Game.unity"
+        ],
         "startupScene": 0,
         "packages": {
             "default": {
@@ -2076,10 +2078,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.WaitForSecondsRealtime",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.WaitUntil",
                 "excluded": true
             },
@@ -2313,10 +2311,6 @@
             },
             {
                 "name": "UnityEngine.Rigidbody2D",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.Video.VideoPlayer",
                 "excluded": true
             },
             {
@@ -5077,7 +5071,7 @@
             },
             {
                 "name": "UnityEngine.Space",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.SpriteAlignment",
@@ -8498,6 +8492,86 @@
             {
                 "name": "DG.Tweening.Plugins.Core.ITPlugin$4",
                 "excluded": false
+            },
+            {
+                "name": "Newtonsoft.Json.JsonException",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.JsonPropertyAttribute",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.JsonSerializerSettings",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.Utils.AssemblyVersion",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.JsonSerializationException",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.DefaultValueHandling",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.Formatting",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.JsonConstructorAttribute",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.JsonIgnoreAttribute",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.NullValueHandling",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.ObjectCreationHandling",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.Required",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.Serialization.IContractResolver",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.Serialization.ISerializationBinder",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.TypeNameHandling",
+                "excluded": true
+            },
+            {
+                "name": "Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver",
+                "excluded": true
+            },
+            {
+                "name": "ChaseState",
+                "excluded": false
+            },
+            {
+                "name": "Obstacle.ObstacleType",
+                "excluded": false
+            },
+            {
+                "name": "PoliceChaser.Mode",
+                "excluded": false
+            },
+            {
+                "name": "TutorialHand.HandMode",
+                "excluded": false
             }
         ],
         "unusedMethods": [
@@ -10963,7 +11037,7 @@
                 "instanceMethods": [
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getDefaultValue",
@@ -10991,7 +11065,7 @@
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -10999,11 +11073,11 @@
                     },
                     {
                         "name": "moveNext",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Dispose",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "System$Collections$IEnumerator$reset",
@@ -15955,7 +16029,7 @@
                 "instanceMethods": [
                     {
                         "name": "value#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "onUnitSphere#get",
@@ -18683,7 +18757,7 @@
                     },
                     {
                         "name": "mainTexture#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "mainTexture#set",
@@ -19137,7 +19211,7 @@
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -19629,7 +19703,7 @@
                     },
                     {
                         "name": "Rotate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Rotate$1",
@@ -19637,7 +19711,7 @@
                     },
                     {
                         "name": "Rotate$2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RotateAround",
@@ -20261,11 +20335,11 @@
                     },
                     {
                         "name": "fieldOfView#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fieldOfView#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fov#get",
@@ -21921,7 +21995,7 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -21939,7 +22013,7 @@
                     },
                     {
                         "name": "sharedMesh#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sharedMesh#set",
@@ -29302,10 +29376,6 @@
                         "excluded": true
                     },
                     {
-                        "name": "IsGrounded#get",
-                        "excluded": true
-                    },
-                    {
                         "name": "init",
                         "excluded": false
                     },
@@ -29314,27 +29384,19 @@
                         "excluded": false
                     },
                     {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
                         "name": "FixedUpdate",
                         "excluded": false
                     },
                     {
-                        "name": "Free",
-                        "excluded": true
-                    },
-                    {
-                        "name": "skidControls",
+                        "name": "UpdateRollAngle",
                         "excluded": false
                     },
                     {
-                        "name": "UpdateTranslatedCarRoll",
+                        "name": "TryGetForwardDistance",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateWheelModel",
                         "excluded": false
                     }
                 ]
@@ -33357,6 +33419,942 @@
                     },
                     {
                         "name": "EaseInOut",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Newtonsoft.Json.JsonConvert",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "stringify",
+                        "excluded": true
+                    },
+                    {
+                        "name": "parse",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getEnumerableElementType",
+                        "excluded": true
+                    },
+                    {
+                        "name": "validateReflectable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "defaultGuard",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getCacheByType",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getMembers",
+                        "excluded": true
+                    },
+                    {
+                        "name": "preRawProcess",
+                        "excluded": true
+                    },
+                    {
+                        "name": "preProcess",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PopulateObject",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BindToName",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BindToType",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SplitFullyQualifiedTypeName",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetAssemblyDelimiterIndex",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Trim",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SerializeObject",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getInstanceBuilder",
+                        "excluded": true
+                    },
+                    {
+                        "name": "createInstance",
+                        "excluded": true
+                    },
+                    {
+                        "name": "needReuse",
+                        "excluded": true
+                    },
+                    {
+                        "name": "tryToGetCastOperator",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DeserializeObject",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.Video.VideoPlayer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "controlledAudioTrackMaxCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "source#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "source#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "time#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "time#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "frame#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "url#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "url#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "currentClip#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "clip#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "clip#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "targetMaterialRenderer#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "targetMaterialRenderer#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "targetMaterialProperty#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "targetMaterialProperty#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "playOnAwake#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "playOnAwake#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "isLooping#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "isLooping#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "isPlaying#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "isPaused#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "isPrepared#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "width#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "height#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "frameCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "frameRate#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "playbackSpeed#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "playbackSpeed#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "canSetDirectAudioVolume#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "canSetPlaybackSpeed#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "canSetTime#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "canSetTimeUpdateMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "canStep#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "clockTime#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "length#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "waitForFirstFrame#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "frameReady#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "audioTrackCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "controlledAudioTrackCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "aspectRatio#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "pixelAspectRatioDenominator#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "pixelAspectRatioNumerator#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "audioOutputMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "canSetSkipOnDrop#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "externalReferenceTime#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sendFrameReadyEvents#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "skipOnDrop#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "targetCamera#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "targetCamera3DLayout#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "targetCameraAlpha#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "timeReference#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "texture#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CreateVideoElement",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InvokePlayEvent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InvokeEndEvent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddVideoListeners",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RemoveVideoListeners",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnInteraction",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateTexture",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetDirectAudioMute",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Play",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryPlay",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnVideoPlay",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Pause",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnMasterVolumeChanged",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetAudioChannelCount",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetAudioSampleRate",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetDirectAudioMute",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetDirectAudioVolume",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsAudioTrackEnabled",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetDirectAudioVolume",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StepForward",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Stop",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EnableAudioTrack",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetAudioLanguageCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetTargetAudioSource",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetTargetAudioSource",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "BridgeZone",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "FallEdgeZ#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Reset",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnTriggerEnter",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetZone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "ChaseCameraFollow",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DesiredPosition",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SnapToTarget",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "ChaseGameManager",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "State#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StartFlow",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandleSwipe",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandleHold",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPlayerLaneChanged",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnObstacleDodged",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPlayerCrash",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RestartLevel",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EnterRoadblock",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateRoadblockHand",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RoadblockPassed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EnterBridge",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LaunchBridgeJump",
+                        "excluded": false
+                    },
+                    {
+                        "name": "WinSequence",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPoliceSplash",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlaySfx",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandleTap",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "ChaseUIManager",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnRetryClicked",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowPerfectDrift",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowCloseCall",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowEscapeBonus",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowTooFast",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowFailed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowFailedDelayed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HideAllPopups",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowSwipeHand",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowHoldHand",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HideHand",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetOff",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Flash",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FlashRoutine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PunchScale",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowStartTap",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HideStartTap",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowWin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowPersistent",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Obstacle",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetObstacle",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "PlayerChaseController",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "CurrentLane#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsNitro#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsJumping#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsRunning#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CurrentForwardSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TargetX#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LaneOffsetX",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ChangeLane",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ActivateNitro",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StartRunning",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StopRunning",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LaunchJump",
+                        "excluded": false
+                    },
+                    {
+                        "name": "JumpRoutine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnTriggerEnter",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetRunner",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DriftToWinPose",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DriftToWinPoseRoutine",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "PoliceChaser",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StartFollowing",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StopChase",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CatchPlayer",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FallIntoWater",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FallRoutine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetChaser",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "PoliceLightFlasher",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "RoadblockZone",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "PassZ#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Reset",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnTriggerEnter",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetZone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "SwipeInput",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "TutorialHand",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CacheBase",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowSwipe",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowHold",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Hide",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Play",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SwipeRoutine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HoldRoutine",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.WaitForSecondsRealtime",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "keepWaiting#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Reset",
                         "excluded": false
                     }
                 ]

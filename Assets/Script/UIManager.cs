@@ -161,14 +161,14 @@ public class UIManager : MonoBehaviour
 
     private IEnumerator ShowWinDelayed()
     {
-        yield return new WaitForSeconds(0.8f);
+        yield return new WaitForSeconds(2f);
 
         if (winPopup == null)
         {
             Debug.LogError("[UIManager] winPopup chưa được gán trong Inspector!");
             yield break;
         }
-LunaManager.ins.ShowEndCard();
+        LunaManager.ins.ShowEndCard();
         winPopup.SetActive(true);
         AnimatePopupIn(winPopup.transform);
         Debug.Log("[UIManager] Win popup hiện ra");
