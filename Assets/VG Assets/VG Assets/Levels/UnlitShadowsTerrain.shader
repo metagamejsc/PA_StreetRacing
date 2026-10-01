@@ -69,6 +69,5 @@ Shader "Custom/UnlitTerrainShadows"
         }
 
         // shadow casting support
-        UsePass "Legacy Shaders/VertexLit/SHADOWCASTER"
     }
 }
